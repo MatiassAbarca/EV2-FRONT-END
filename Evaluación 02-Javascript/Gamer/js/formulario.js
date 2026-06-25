@@ -1,4 +1,5 @@
 // Implementar formulario
+//https://github.com/MatiassAbarca/EV2-FRONT-END
 const btnInscripcion = document.getElementById("btnInscripcion");
 const contenedorErrores = document.getElementById("errores");
 
